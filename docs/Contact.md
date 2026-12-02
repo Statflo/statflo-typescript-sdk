@@ -22,6 +22,8 @@ Name | Type
 `primaryContact` | boolean
 `dealer` | [Dealer](Dealer.md)
 `dateAdded` | Date
+`dateCreated` | Date
+`dateUpdated` | Date
 `jobTitle` | string
 `source` | string
 `sourceId` | number
@@ -57,6 +59,8 @@ const example = {
   "primaryContact": null,
   "dealer": null,
   "dateAdded": null,
+  "dateCreated": null,
+  "dateUpdated": null,
   "jobTitle": null,
   "source": null,
   "sourceId": null,

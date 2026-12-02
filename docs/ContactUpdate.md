@@ -21,6 +21,8 @@ Name | Type
 `email` | string
 `primaryContact` | boolean
 `dateAdded` | Date
+`dateCreated` | Date
+`dateUpdated` | Date
 `jobTitle` | string
 `source` | string
 `sourceId` | number
@@ -55,6 +57,8 @@ const example = {
   "email": null,
   "primaryContact": null,
   "dateAdded": null,
+  "dateCreated": null,
+  "dateUpdated": null,
   "jobTitle": null,
   "source": null,
   "sourceId": null,
