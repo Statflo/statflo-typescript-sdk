@@ -1,6 +1,6 @@
 {
   "name": "@statflo/statflo-typescript-sdk",
-  "version": "4.1.228",
+  "version": "4.1.230",
   "description": "OpenAPI client for @statflo/statflo-typescript-sdk",
   "author": "Statflo",
   "repository": {
