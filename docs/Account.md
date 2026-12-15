@@ -49,7 +49,6 @@ Name | Type
 `preferredCarrierId` | number
 `oldBan` | string
 `customerBusinessUnitCustomerId` | string
-`brandId` | number
 `seatType` | string
 `rptBu` | string
 `recordOwned` | boolean
@@ -108,7 +107,6 @@ const example = {
   "preferredCarrierId": null,
   "oldBan": null,
   "customerBusinessUnitCustomerId": null,
-  "brandId": null,
   "seatType": null,
   "rptBu": null,
   "recordOwned": null,

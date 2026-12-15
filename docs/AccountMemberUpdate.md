@@ -64,6 +64,8 @@ Name | Type
 `subscriberId` | string
 `portInCarrierId` | number
 `portInCarrierName` | string
+`createdAt` | Date
+`dateUpdated` | Date
 
 ## Example
 
@@ -130,6 +132,8 @@ const example = {
   "subscriberId": null,
   "portInCarrierId": null,
   "portInCarrierName": null,
+  "createdAt": null,
+  "dateUpdated": null,
 } satisfies AccountMemberUpdate
 
 console.log(example)
